@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dify Code Node Debugging"
+  short_description: "Debug Dify workflow code-node contracts"
+  default_prompt: "Use $dify-code-node-debugging to diagnose this Dify Code node failure."
